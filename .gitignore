@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data is downloaded, not stored in Git
+data/raw/*
+!data/raw/.gitkeep
+
+# System files
+.DS_Store
